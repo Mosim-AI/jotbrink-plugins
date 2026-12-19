@@ -1,0 +1,9 @@
+{
+  "$schema": "./registry.schema.json",
+  "schemaVersion": 1,
+  "registryId": "mosim-official",
+  "name": "Jotbrink Official Plugin Registry",
+  "homepage": "https://github.com/Mosim-AI/jotbrink-plugins",
+  "updatedAt": "2026-12-20T00:00:00Z",
+  "plugins": []
+}
