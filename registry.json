@@ -4,6 +4,41 @@
   "registryId": "mosim-official",
   "name": "Jotbrink Official Plugin Registry",
   "homepage": "https://github.com/Mosim-AI/jotbrink-plugins",
-  "updatedAt": "2026-12-20T00:00:00Z",
-  "plugins": []
+  "updatedAt": "2026-12-20T03:06:00Z",
+  "plugins": [
+    {
+      "id": "jotbrink-waterfall",
+      "name": "Visual Waterfall Editor",
+      "summary": "Multi-platform adaptive masonry waterfall browser and inline editor for X, YouTube, Instagram, Facebook, images, and web links.",
+      "description": "Browse and edit linked media nodes across your current sheet or entire workbook with 1-6 column ResizeObserver masonry, 7-dimensional filtering, dual timeline sorting, inline task/priority/marker/label editing, and batch actions.",
+      "author": "Mosim-AI",
+      "license": "AGPL-3.0-only",
+      "repository": "Mosim-AI/jotbrink-plugins",
+      "homepage": "https://github.com/Mosim-AI/jotbrink-plugins",
+      "icon": "layout-grid",
+      "latestVersion": "1.0.0",
+      "downloadUrl": "https://github.com/Mosim-AI/jotbrink-plugins/releases/download/waterfall-v1.0.0/jotbrink-waterfall-1.0.0.jbplugin",
+      "sha256": "36d44e4ffe68aab3f99f7a91af23d9bacc58104c30ad01911eb782b8576fe349",
+      "category": "views",
+      "tags": [
+        "waterfall",
+        "masonry",
+        "x",
+        "twitter",
+        "youtube",
+        "instagram",
+        "facebook",
+        "media"
+      ],
+      "permissions": [
+        "workbook:read",
+        "workbook:write",
+        "view:workspace",
+        "ui:command",
+        "settings:own"
+      ],
+      "minAppVersion": "1.4.0",
+      "updatedAt": "2026-12-20T03:06:00Z"
+    }
+  ]
 }
